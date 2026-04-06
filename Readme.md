@@ -1,4 +1,4 @@
-# Личный проект «{{projectTitle}}»
+# Личный проект «2026 Sedona»
 
 * Студент: [VBilokur](https://htmlacademy.ru/profile/bilokurv).
 * Наставник: `Self-study`.
